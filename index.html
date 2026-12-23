@@ -184,6 +184,44 @@
       margin-bottom: 22px;
     }
 
+    .shopping-note {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      max-width: 560px;
+      margin: 0 0 22px;
+      padding: 15px 17px;
+      background: rgba(255, 253, 249, 0.82);
+      border: 1px solid rgba(182, 143, 87, 0.32);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+      color: var(--cocoa);
+      font-size: 0.82rem;
+      line-height: 1.65;
+    }
+
+    .shopping-note-mark {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 27px;
+      height: 27px;
+      border-radius: 50%;
+      background: rgba(182, 143, 87, 0.15);
+      color: var(--cocoa);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .shopping-note strong {
+      display: block;
+      color: var(--espresso);
+      font-size: 0.86rem;
+      margin-bottom: 3px;
+    }
+
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
@@ -790,6 +828,13 @@
       <div class="hero-note">
         <strong>A Little Note:</strong> I would prefer non-food gifts, please. No food or edible items. Thank you!
       </div>
+      <aside class="shopping-note" aria-label="Shopping note">
+        <span class="shopping-note-mark" aria-hidden="true">i</span>
+        <div>
+          <strong>A Little Shopping Note</strong>
+          The links provided for shoes, perfumes and bags include both vendors and shopping suggestions. You are welcome to purchase from the listed vendors or explore other stores of your choice. If you already have a preferred vendor, feel free to shop there. The links are simply there to make your shopping easier, especially if you do not have a store in mind.
+        </div>
+      </aside>
       <div class="hero-meta">
         <span><strong>35</strong> Curated Wishes</span>
         <span><strong>7</strong> Categories</span>
